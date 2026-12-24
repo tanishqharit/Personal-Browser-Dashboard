@@ -18,7 +18,8 @@
         {"name": "Walmart", "url": "https://www.walmart.com"},
         {"name": "Amazon Music", "url": "https://music.amazon.in/my/library"},
         {"name": "Proton", "url": "https://account.proton.me/apps"},
-        {"name": "Claude Skills", "url": "https://www.skills.sh/"}
+        {"name": "Claude Skills", "url": "https://www.skills.sh/"},
+        {"name": "Phone No Search", "url": "https://www.fastpeoplesearch.com/"}
       ]
     },
     {
